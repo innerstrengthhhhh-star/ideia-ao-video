@@ -4,18 +4,39 @@ Guia completo para deixar o computador pronto. Feito por **shiinyy** (Discord). 
 
 [← Voltar à página principal](README.md)
 
-## Resumo
+## Jeito mais fácil: a sua IA instala tudo
 
-| Item | Para que serve | Obrigatório? |
+Depois de instalar o programa de IA (passo 1), copie e mande:
+
+```text
+Leia o arquivo REQUISITOS.md de
+https://github.com/innerstrengthhhhh-star/iniciarfluxo
+Veja o que já está instalado no meu computador,
+me mostre o que falta, instale TUDO da lista
+depois que eu autorizar e confira cada item.
+```
+
+<p><img src="imagens/ferramentas.png" alt="Ferramentas: Node.js, Python, FFmpeg, HyperFrames, GSAP, Chrome sem janela, faster-whisper, PySceneDetect, OpenCV, yt-dlp, Playwright, Pillow e NumPy" width="100%"></p>
+
+## Lista completa
+
+| Ferramenta | Para que serve | Etapas |
 |---|---|:-:|
-| Um programa de IA | Conduz o fluxo e executa o trabalho | Sim |
-| FFmpeg | Corta, monta e trata o som | Sim |
-| Python 3.9 ou mais novo | Roda os scripts que a IA escreve | Sim |
-| faster-whisper | Transcreve a narração, com o tempo de cada palavra | Sim |
-| Pillow e NumPy | Folhas de quadros e cenas em imagem | Recomendado |
-| Placa de vídeo NVIDIA | Acelera a transcrição | Não |
+| Um programa de IA | Conduz o fluxo | todas |
+| [Node.js](https://nodejs.org) 22.19 ou mais novo | Roda o HyperFrames | 8 |
+| Python 3.11 ou mais novo | Roda os scripts | várias |
+| [FFmpeg](https://ffmpeg.org) | Corte, som e montagem | várias |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Transforma cenas em HTML em vídeo | 8 |
+| [GSAP](https://gsap.com) | Movimento dentro das cenas | 8 |
+| Chrome sem janela | Desenha cada quadro das animações | 8 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Transcreve a narração | 4 e 5 |
+| [PySceneDetect](https://www.scenedetect.com) e OpenCV | Medem os cortes e analisam quadros | 1 e 11 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Baixa o vídeo de referência para estudo | 1 |
+| [Playwright](https://playwright.dev/python/) | Print de páginas públicas | 7 |
+| Pillow, NumPy e requests | Imagens, contas e downloads | várias |
+| Placa de vídeo NVIDIA | Acelera a transcrição (opcional) | 4 |
 
-Você **não** precisa de programa de edição: o fluxo monta o vídeo com FFmpeg. Se preferir editar à mão, use o [guia em PDF](Guia-de-Edicao.pdf).
+Use o vídeo de referência só para estudar o estilo. Não copie trechos dele sem permissão.
 
 ## O computador
 
@@ -72,11 +93,13 @@ npm install -g @google/gemini-cli
 npm i -g @opencode/cli@latest
 ```
 
-## 2. FFmpeg, Python e transcrição
+## 2. Base: Node.js, Python e FFmpeg
 
-### Windows
+### Windows (PowerShell, um comando por vez)
 
-Abra o **PowerShell** (menu Iniciar, digite "PowerShell") e rode um comando por vez:
+```powershell
+winget install -e --id OpenJS.NodeJS.LTS
+```
 
 ```powershell
 winget install -e --id Python.Python.3.12
@@ -86,26 +109,14 @@ winget install -e --id Python.Python.3.12
 winget install -e --id Gyan.FFmpeg
 ```
 
-**Feche e abra o PowerShell de novo** e instale os pacotes:
-
-```powershell
-py -m pip install faster-whisper pillow numpy
-```
+**Feche e abra o PowerShell de novo.**
 
 ### macOS
 
-Se não tiver o Homebrew, instale em [brew.sh](https://brew.sh). Depois:
+Instale o [Homebrew](https://brew.sh) e depois:
 
 ```bash
-brew install python ffmpeg
-```
-
-```bash
-python3 -m venv ~/fluxo-python
-```
-
-```bash
-~/fluxo-python/bin/pip install faster-whisper pillow numpy
+brew install node python ffmpeg
 ```
 
 ### Linux (Ubuntu e Debian)
@@ -114,36 +125,74 @@ python3 -m venv ~/fluxo-python
 sudo apt update && sudo apt install -y ffmpeg python3 python3-venv python3-pip
 ```
 
+Instale o Node.js pelo [site oficial](https://nodejs.org/en/download): o do `apt` costuma ser antigo.
+
+## 3. Pacotes do Python
+
+### Windows
+
+```powershell
+py -m pip install faster-whisper numpy pillow opencv-python scenedetect requests yt-dlp playwright
+```
+
+```powershell
+py -m playwright install chromium
+```
+
+### macOS e Linux
+
 ```bash
 python3 -m venv ~/fluxo-python
 ```
 
 ```bash
-~/fluxo-python/bin/pip install faster-whisper pillow numpy
+~/fluxo-python/bin/pip install faster-whisper numpy pillow opencv-python scenedetect requests yt-dlp playwright
 ```
 
-No macOS e no Linux, avise a IA: *"o Python do fluxo está em ~/fluxo-python"*.
+```bash
+~/fluxo-python/bin/python -m playwright install --with-deps chromium
+```
 
-## 3. Conferir se deu certo
+Avise a IA: *"o Python do fluxo está em ~/fluxo-python"*.
+
+## 4. HyperFrames (animações)
+
+Baixar o navegador que desenha os quadros:
+
+```bash
+npx --yes hyperframes browser ensure
+```
+
+Ensinar a sua IA a usar o HyperFrames:
+
+```bash
+npx --yes hyperframes skills update
+```
+
+## 5. Conferir se deu certo
+
+```bash
+node --version
+```
 
 ```bash
 ffmpeg -version
 ```
 
+```bash
+npx --yes hyperframes doctor
+```
+
 No Windows:
 
 ```powershell
-py --version
-```
-
-```powershell
-py -c "import faster_whisper; print('transcrição ok')"
+py -c "import faster_whisper, cv2, scenedetect, playwright, yt_dlp; print('pacotes ok')"
 ```
 
 No macOS e no Linux:
 
 ```bash
-~/fluxo-python/bin/python -c "import faster_whisper; print('transcrição ok')"
+~/fluxo-python/bin/python -c "import faster_whisper, cv2, scenedetect, playwright, yt_dlp; print('pacotes ok')"
 ```
 
 ## Sobre a transcrição
@@ -168,15 +217,4 @@ Na primeira vez que transcrever, o faster-whisper baixa um modelo. Os tamanhos s
 | `externally-managed-environment` | Use os comandos com `venv` acima |
 | A skill não aparece | Confira a pasta e abra uma conversa nova |
 
-## Se preferir, peça para a IA
-
-Depois de instalar o programa de IA, mande:
-
-```text
-Leia o arquivo REQUISITOS.md de
-https://github.com/innerstrengthhhhh-star/iniciarfluxo
-Veja o que já está instalado, me diga o que falta
-e instale só depois que eu autorizar.
-```
-
-Durante a edição, a IA pode sugerir outra ferramenta, por exemplo para animações. Ela deve explicar o que é e esperar o seu "sim".
+Durante a edição, a IA pode sugerir outra ferramenta. Ela deve explicar o que é e esperar o seu "sim".

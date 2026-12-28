@@ -24,6 +24,8 @@ Guia a pessoa por 11 etapas. Termina com o vídeo pronto no computador dela; nã
 Os caminhos `etapas/` e `modelos/` ficam dentro da pasta desta skill, não na pasta do vídeo.
 
 ## Ao começar
+**Primeiro, antes de qualquer pergunta:** siga `etapas/00-dependencias.md`. Não comece a etapa 1 sem essa conferência.
+
 1. Procure `Trabalho/estado.md` na pasta aberta. Se existir, diga em poucas linhas onde o vídeo parou e ofereça continuar.
 2. Se não existir, confirme com a pessoa a pasta do projeto e crie `Brutos`, `Assets`, `Docs`, `Trabalho` e `Renders`.
 3. Crie `Trabalho/estado.md` com a lista das etapas, todas como pendente.
@@ -49,4 +51,4 @@ Os caminhos `etapas/` e `modelos/` ficam dentro da pasta desta skill, não na pa
 - Modelos em branco para copiar: pasta `modelos` desta skill.
 
 ## Ferramentas
-FFmpeg e Python resolvem corte, som e montagem. A transcrição pode ser feita com faster-whisper. Confira o que já está instalado na primeira vez e diga o que falta. Os scripts são escritos conforme a necessidade; teste cada um em um trecho curto e guarde em `Trabalho/scripts`.
+A lista completa e a instalação estão em `etapas/00-dependencias.md`. Os scripts são escritos conforme a necessidade; teste cada um em um trecho curto e guarde em `Trabalho/scripts`.

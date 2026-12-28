@@ -71,14 +71,11 @@ No Muse ou em outro programa que leia `SKILL.md`, use a pasta de skills dele. Es
 > [!TIP]
 > Separe de 1 a 3 vídeos com o estilo de edição que você quer. É uma das primeiras perguntas.
 
-### O que precisa estar no computador
+### O que a IA instala
 
-| Item | Para que serve |
-|---|---|
-| Um programa de IA | Conduz o fluxo |
-| FFmpeg | Corte, montagem e som |
-| Python 3.9 ou mais novo | Scripts |
-| faster-whisper | Transcrição da narração |
+<p><img src="imagens/ferramentas.png" alt="Node.js, Python, FFmpeg, HyperFrames, GSAP, Chrome sem janela, faster-whisper, PySceneDetect, OpenCV, yt-dlp, Playwright, Pillow e NumPy" width="100%"></p>
+
+Na primeira vez, a IA confere o que já existe, mostra o que falta e instala tudo depois do seu "sim".
 
 **[Ver o guia completo de instalação, comando por comando →](REQUISITOS.md)**
 

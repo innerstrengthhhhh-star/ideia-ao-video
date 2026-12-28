@@ -8,7 +8,7 @@ Construir as cenas animadas do plano no estilo da referência, presas às palavr
 **Onde as animações serão feitas?**
 - No próprio programa de edição.
 - No After Effects ou parecido.
-- Em código, feito pela IA.
+- Em código, com HyperFrames, feito pela IA.
 
 ## O que fazer
 1. Faça uma imagem parada de cada cena e aprove o visual.
