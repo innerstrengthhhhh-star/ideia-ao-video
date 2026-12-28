@@ -28,7 +28,7 @@
 <a name="como-funciona"></a>
 <p><img src="imagens/t-etapas.png" alt="Como funciona" width="100%"></p>
 
-<p><img src="imagens/etapas2.png" alt="11 etapas. Preparar: ideia e referência, roteiro, narração, preparo. Montar o visual: cortes, plano visual, imagens e vídeos, animações. Finalizar: câmera, som, montagem." width="100%"></p>
+<p><img src="imagens/etapas3.png" alt="11 etapas. Preparar: ideia e referência, roteiro, narração, preparo. Montar o visual: cortes, plano visual, imagens e vídeos, animações. Finalizar: câmera, som, montagem." width="100%"></p>
 
 <p align="center"><img src="imagens/conversa2.png" alt="Exemplo: a IA pergunta o tema e o vídeo de referência, depois mede os cortes e mostra o resumo do estilo." width="85%"></p>
 
