@@ -1,0 +1,29 @@
+﻿EDIÇÃO DE VÍDEO COM IA
+Criado por shiinyy (Discord)
+
+O que tem aqui
+- skill: o fluxo que a IA conduz, fazendo as perguntas.
+- Serve para canal dark e para quem aparece na tela.
+
+Usar com IA
+1. Abra a pasta skill e copie a pasta iniciarfluxo.
+2. Cole na pasta do programa que você usa. Se ela não existir, crie.
+
+   Claude Code
+   Windows: C:\Users\SEU-USUARIO\.claude\skills\
+   Mac e Linux: ~/.claude/skills/
+
+   Codex, Gemini CLI e OpenCode
+   Windows: C:\Users\SEU-USUARIO\.agents\skills\
+   Mac e Linux: ~/.agents/skills/
+
+3. Abra o programa na pasta do seu vídeo e escreva:
+   Claude Code: /iniciarfluxo
+   Codex: $iniciarfluxo
+   Gemini CLI e OpenCode: use a skill iniciarfluxo
+
+Ele começa perguntando o tema e quais vídeos serão a referência do estilo de edição.
+Separe de 1 a 3 vídeos de que você gosta antes de começar.
+
+Licença
+Pode usar, compartilhar e adaptar, dando o crédito. Não pode vender. Veja LICENCA.txt.
