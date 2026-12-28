@@ -36,6 +36,19 @@ O vídeo fica no seu computador. O fluxo não publica nada.
 
 ## Instalar
 
+### Deixe a IA instalar
+
+Copie o texto abaixo e mande para a sua IA (Claude Code, Codex, Gemini, OpenCode...):
+
+```text
+Instale a skill "iniciarfluxo" deste repositório: https://github.com/innerstrengthhhhh-star/iniciarfluxo
+Copie a pasta iniciarfluxo para a sua pasta de skills. Se já existir uma com esse nome, me avise antes de substituir.
+```
+
+Ela baixa e coloca na pasta certa. Se pedir autorização, é só aprovar. Depois, abra uma conversa nova e chame a skill.
+
+### Ou instale você mesmo
+
 1. [Baixe o zip](https://github.com/innerstrengthhhhh-star/iniciarfluxo/releases/latest/download/iniciarfluxo.zip) e extraia.
 2. Copie a pasta `skill/iniciarfluxo` para a pasta de skills do seu programa. Se ela não existir, crie.
 3. Abra o programa na pasta do seu vídeo e chame a skill.
