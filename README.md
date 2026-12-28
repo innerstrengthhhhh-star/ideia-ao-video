@@ -43,13 +43,14 @@
 Copie o texto abaixo e mande para a sua IA (Claude Code, Codex, Gemini, OpenCode...):
 
 ```text
-Instale a skill "iniciarfluxo" deste repositório:
+Instale a versão mais recente da skill "iniciarfluxo":
 https://github.com/innerstrengthhhhh-star/iniciarfluxo
-Copie a pasta iniciarfluxo para a sua pasta de skills.
-Se já existir uma com esse nome, me avise antes de substituir.
+Siga o arquivo INSTALAR.md desse repositório.
 ```
 
-Ela baixa e coloca na pasta certa. Se pedir autorização, é só aprovar. Depois, abra uma conversa nova e chame a skill.
+Não precisa baixar o zip: a IA pega a versão mais nova direto do repositório. Depois, abra uma conversa nova e chame a skill.
+
+**Para atualizar**, mande o mesmo texto de novo. A skill também avisa quando existir uma versão nova.
 
 ### Ou instale você mesmo
 

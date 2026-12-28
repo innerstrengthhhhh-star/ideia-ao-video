@@ -23,6 +23,9 @@ Guia a pessoa por 11 etapas. Serve para canal dark (sem aparecer) e para quem ap
 
 Os caminhos `etapas/` e `modelos/` ficam dentro da pasta desta skill, não na pasta do vídeo.
 
+## Versão
+A versão instalada está no arquivo `VERSAO` desta pasta. Ao começar um vídeo novo, leia `https://raw.githubusercontent.com/innerstrengthhhhh-star/iniciarfluxo/main/iniciarfluxo/VERSAO` (só leitura). Se o número de lá for maior, avise e pergunte se a pessoa quer atualizar, seguindo `https://raw.githubusercontent.com/innerstrengthhhhh-star/iniciarfluxo/main/INSTALAR.md`. Sem internet ou com erro, siga sem avisar. Nunca atualize sem o "sim" nem no meio de um vídeo.
+
 ## Ao começar
 **Primeiro, antes de qualquer pergunta:** siga `etapas/00-dependencias.md`. Não comece a etapa 1 sem essa conferência.
 
