@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/capa.png" alt="iniciarfluxo: edição de vídeo narrado conduzida por IA, em 11 etapas" width="100%">
+  <img src="imagens/capa2.png" alt="Edição de Vídeo com IA, por shiinyy" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,9 @@
   Claude Code · Codex · Gemini CLI · Antigravity · OpenCode · Muse
 </p>
 
-O **iniciarfluxo** é uma skill que dirige a edição do seu vídeo narrado, do tema ao arquivo final. A IA estuda os vídeos que você admira, transforma o estilo deles em regras e segue essas regras em cada corte, cena e som.
+Criado por **shiinyy** (Discord).
+
+O **Edição de Vídeo com IA** é uma skill (comando `/iniciarfluxo`) que dirige a edição do seu vídeo narrado, do tema ao arquivo final. A IA estuda os vídeos que você admira, transforma o estilo deles em regras e segue essas regras em cada corte, cena e som.
 
 Você decide, ela executa. Nenhuma etapa avança sem a sua aprovação.
 
