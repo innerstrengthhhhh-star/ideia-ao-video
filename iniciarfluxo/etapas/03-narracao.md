@@ -7,6 +7,7 @@ Ter uma voz limpa, com volume e tom estáveis do começo ao fim. Ela é o relóg
 ## Perguntar à pessoa
 **De onde vem a voz?**
 - Vou gravar a minha.
+- Gravo o vídeo aparecendo: a voz vem dele.
 - Vou gerar com uma ferramenta de voz por IA.
 - O áudio já está pronto.
 
@@ -18,6 +19,7 @@ Ter uma voz limpa, com volume e tom estáveis do começo ao fim. Ela é o relóg
 5. Ouça do começo ao fim e anote frases com tom, volume ou pronúncia diferentes.
 
 ## Como conduzir
+- Quando a pessoa aparece na tela, o áudio da gravação é a narração: guarde o vídeo original em Brutos, extraia narracao.wav dele e não troque a voz. Se ela ainda for gravar, peça câmera firme, luz de frente e o vídeo inteiro de uma vez.
 - Confira o arquivo com ffprobe e volumedetect: duração, erros de leitura e pico.
 - A pessoa precisa ouvir e aprovar a voz antes da próxima etapa.
 

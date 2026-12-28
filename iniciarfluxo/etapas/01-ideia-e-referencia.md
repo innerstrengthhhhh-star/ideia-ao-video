@@ -5,6 +5,11 @@ Escolher um tema com sinais de que as pessoas querem ver e decidir com quais ví
 **Arquivos que esta etapa entrega:** briefing.md, referencia-de-estilo.md
 
 ## Perguntar à pessoa
+**Que tipo de canal é o seu?**
+- Canal dark: ninguém aparece, só a voz e as imagens.
+- Eu apareço na tela falando.
+- Um pouco dos dois.
+
 **Sobre o que é o vídeo?**
 - Já tenho o tema (conte do jeito que vier).
 - Tenho só o assunto geral: quero ver o que está em alta nele.

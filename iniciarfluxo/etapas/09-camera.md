@@ -21,6 +21,7 @@ Dar vida às fotos, vídeos e documentos e conduzir o olhar para o que está sen
 - Entregue um rascunho do vídeo com as cenas numeradas para a pessoa pedir ajustes.
 
 ## Regras de ofício
+- Pessoa falando: aproximação nas frases fortes e volta ao aberto depois, sempre com os olhos no terço de cima.
 - Foto e vídeo real: aproximação de 5 a 8% ao longo da cena.
 - Documento: movimento bem mais forte. Compare o primeiro e o último quadro; se parecem iguais, está fraco.
 - Alterne aberto e fechado entre duas imagens reais seguidas.

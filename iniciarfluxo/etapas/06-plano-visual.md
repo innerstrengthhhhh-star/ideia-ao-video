@@ -29,6 +29,7 @@ Decidir no papel o que aparece em cada segundo. É a etapa que mais pesa na qual
 - Não anime nem baixe nada nesta etapa.
 
 ## Regras de ofício
+- Se você aparece na tela, a sua imagem é a base: planeje quando ela fica inteira, aproximada, dividida com um gráfico ou coberta por outra cena.
 - Pergunte sempre: "esta imagem explica esta frase?" Se ela serviria para qualquer vídeo, troque.
 - Use imagem real quando a coisa existe e pode ser vista: pessoa, lugar, documento, objeto.
 - Use animação para processo, comparação, número e ideia abstrata.

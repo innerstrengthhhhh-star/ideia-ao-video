@@ -7,6 +7,7 @@ Organizar os arquivos e saber em que segundo cada frase é dita.
 ## Perguntar à pessoa
 **Que material você já tem além da voz?**
 - Só a narração.
+- Tenho o vídeo de mim falando.
 - Tenho vídeos ou fotos meus.
 - Tenho gravação de tela ou prints.
 

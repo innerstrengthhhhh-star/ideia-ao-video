@@ -5,7 +5,7 @@ description: "Conduz a edição de um vídeo narrado do começo ao fim, uma etap
 
 # Fluxo de edição de vídeo
 
-Guia a pessoa por 11 etapas. Termina com o vídeo pronto no computador dela; não publica.
+Guia a pessoa por 11 etapas. Serve para canal dark (sem aparecer) e para quem aparece na tela. Termina com o vídeo pronto no computador dela; não publica.
 
 | Nº | Etapa | Instruções |
 |---|---|---|

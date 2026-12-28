@@ -9,7 +9,6 @@
 <p align="center">
   <a href="#como-funciona"><b>Como funciona</b></a> &nbsp;•&nbsp;
   <a href="#instalar"><b>Instalar</b></a> &nbsp;•&nbsp;
-  <a href="#guia"><b>Guia em PDF</b></a> &nbsp;•&nbsp;
   <a href="#licenca"><b>Licença</b></a>
 </p>
 
@@ -21,9 +20,11 @@
 
 <p align="center"><img src="imagens/destaques.png" alt="Segue o seu estilo de referência. Você aprova cada etapa. O vídeo fica no seu computador e nada é publicado." width="100%"></p>
 
-<p align="center">Criado por <b>shiinyy</b> (Discord). Uma skill (<code>/iniciarfluxo</code>) que dirige a edição do seu vídeo narrado.<br><b>Você decide, a IA executa.</b></p>
+<p align="center">Criado por <b>shiinyy</b> (Discord). Uma skill (<code>/iniciarfluxo</code>) que dirige a edição do seu vídeo, para <b>canal dark</b> ou para <b>quem aparece na tela</b>.<br><b>Você decide, a IA executa.</b></p>
 
 <br>
+
+<p><img src="imagens/canais.png" alt="Serve para canal dark, em que você não aparece, e para canal em que você aparece na tela falando" width="100%"></p>
 
 <a name="como-funciona"></a>
 <p><img src="imagens/t-etapas.png" alt="Como funciona" width="100%"></p>
@@ -78,19 +79,6 @@ No Muse ou em outro programa que leia `SKILL.md`, use a pasta de skills dele. Es
 Na primeira vez, a IA confere o que já existe, mostra o que falta e instala tudo depois do seu "sim".
 
 **[Ver o guia completo de instalação, comando por comando →](REQUISITOS.md)**
-
-<br>
-
-<a name="guia"></a>
-<p><img src="imagens/t-guia.png" alt="Prefere editar sem IA?" width="100%"></p>
-
-O guia em PDF ensina as mesmas 11 etapas para qualquer programa de edição. As [fichas em branco](modelos) acompanham cada fase do trabalho.
-
-<p align="center">
-  <a href="Guia-de-Edicao.pdf"><img src="imagens/guia.png" alt="Três páginas do guia de edição em PDF" width="100%"></a>
-</p>
-
-<p align="center"><a href="Guia-de-Edicao.pdf"><b>Abrir o guia em PDF</b></a></p>
 
 <br>
 

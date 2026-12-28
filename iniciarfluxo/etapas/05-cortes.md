@@ -18,6 +18,7 @@ Deixar a narração limpa e com ritmo. Depois de aprovada, ela trava, porque tud
 5. Aprove e trave. Não mexa mais nos tempos depois daqui.
 
 ## Como conduzir
+- Quando a pessoa aparece na tela, cada corte vale para vídeo e áudio juntos, sem perder a sincronia com a boca. Entregue o rascunho em vídeo e disfarce os pulos alternando aberto e aproximado ou cobrindo com imagem.
 - Decida lendo as frases e deixe as contas de tempo para um script.
 - Entregue um rascunho leve com a voz cortada e a frase atual escrita na tela, para a pessoa ouvir e pedir ajustes por tempo.
 - Se o corte mudar depois de aprovado, avise quais etapas precisam ser refeitas antes de continuar.
