@@ -1,0 +1,4 @@
+* text=auto
+*.pdf binary
+*.txt text eol=crlf
+*.csv text eol=crlf
