@@ -5,11 +5,21 @@ Ter uma voz limpa, com volume e tom estáveis do começo ao fim. Ela é o relóg
 **Arquivos que esta etapa entrega:** narracao.wav
 
 ## Perguntar à pessoa
-**De onde vem a voz?**
-- Vou gravar a minha.
-- Gravo o vídeo aparecendo: a voz vem dele.
-- Vou gerar com uma ferramenta de voz por IA.
+**Como vai ser a narração?**
+- Minha voz, gravando.
+- Voz de IA.
+- Apareço na tela: a voz vem da gravação.
 - O áudio já está pronto.
+
+**Se for voz de IA: como gerar?**
+- Manual, no site do serviço.
+- Ligando uma API, para a IA gerar.
+
+**Se for por API: qual serviço?**
+- ElevenLabs.
+- OpenAI.
+- Voz grátis no meu computador.
+- Outro.
 
 ## O que fazer
 1. Faça um teste de 20 a 30 segundos com o gancho e ouça no fone antes de gravar tudo.
@@ -36,3 +46,38 @@ Ter uma voz limpa, com volume e tom estáveis do começo ao fim. Ela é o relóg
 ## Só avançar quando
 - [ ] A narração foi ouvida inteira.
 - [ ] Nenhum trecho está estourado, cortado ou com tom muito diferente.
+
+## Sub-etapas
+Faça uma de cada vez. Anote cada escolha em `Trabalho/estado.md`.
+
+### 3.1 Escolher o jeito
+- **Minha voz:** vá para 3.2.
+- **Voz de IA:** vá para 3.3.
+- **Apareço na tela:** extraia o áudio da gravação e vá para 3.6.
+- **O áudio já está pronto:** copie para a pasta do vídeo e vá para 3.6.
+
+### 3.2 Gravar a própria voz
+Teste 30 segundos com o gancho, ouça no fone e só então grave tudo. Depois vá para 3.6.
+
+### 3.3 Manual ou por API?
+- **Manual:** a pessoa gera no site do serviço que ela usa. Entregue o roteiro pronto para colar, em blocos se o site tiver limite, peça para baixar o áudio na pasta do vídeo e vá para 3.6.
+- **Por API:** você gera o áudio. Vá para 3.4.
+
+### 3.4 Ligar a API
+Pergunte o serviço: ElevenLabs, OpenAI, uma voz grátis rodando no computador (sem chave) ou outro.
+
+1. Consulte a documentação oficial atual do serviço antes de escrever o script. Não use endereço, modelo ou preço de memória.
+2. **A chave nunca vai no chat.** Peça para a pessoa criar no site do serviço e guardar ela mesma na variável de ambiente (`ELEVENLABS_API_KEY`, `OPENAI_API_KEY` ou a do serviço) ou num arquivo `.env` na pasta do vídeo.
+3. Não mostre a chave na tela, não grave a chave em script, anotação ou no estado, e coloque `.env` no `.gitignore` se a pasta usar git.
+4. Confira se a chave funciona com uma chamada que não gasta crédito, como listar as vozes. Se não funcionar, diga o erro.
+5. Instalar pacote novo também pede o "sim".
+
+### 3.5 Escolher a voz e gerar
+1. Ofereça poucas vozes em português e gere o gancho com 2 ou 3 delas. A pessoa escolhe ouvindo.
+2. Antes de gerar tudo, informe quantos caracteres tem o roteiro, o custo estimado pelo preço atual e peça o "sim".
+3. Gere em blocos por parágrafo, com a mesma voz e os mesmos ajustes, e junte. Se um trecho sair ruim, refaça só ele e avise o custo.
+4. Anote serviço, voz, modelo e ajustes em `Trabalho/estado.md`, para repetir nos próximos vídeos.
+5. Clonar voz, só a da própria pessoa ou com autorização de quem é dono dela.
+
+### 3.6 Conferir e aprovar
+Salve como `narracao.wav`, confira com ffprobe e volumedetect e espere a pessoa ouvir inteira e aprovar.
