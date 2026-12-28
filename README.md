@@ -7,42 +7,45 @@
 </p>
 
 <p align="center">
-  Claude Code · Codex · Gemini CLI · Antigravity · OpenCode · Muse
+  <a href="#como-funciona"><b>Como funciona</b></a> &nbsp;•&nbsp;
+  <a href="#instalar"><b>Instalar</b></a> &nbsp;•&nbsp;
+  <a href="#guia"><b>Guia em PDF</b></a> &nbsp;•&nbsp;
+  <a href="#licenca"><b>Licença</b></a>
 </p>
 
-Criado por **shiinyy** (Discord).
+<p align="center">
+  <code>Claude Code</code> <code>Codex</code> <code>Gemini CLI</code> <code>Antigravity</code> <code>OpenCode</code> <code>Muse</code>
+</p>
 
-O **Edição de Vídeo com IA** é uma skill (comando `/iniciarfluxo`) que dirige a edição do seu vídeo narrado, do tema ao arquivo final. A IA estuda os vídeos que você admira, transforma o estilo deles em regras e segue essas regras em cada corte, cena e som.
+<br>
 
-Você decide, ela executa. Nenhuma etapa avança sem a sua aprovação.
+<p align="center"><img src="imagens/destaques.png" alt="Segue o seu estilo de referência. Você aprova cada etapa. O vídeo fica no seu computador e nada é publicado." width="100%"></p>
 
-## Como funciona
+<p align="center">Criado por <b>shiinyy</b> (Discord). Uma skill (<code>/iniciarfluxo</code>) que dirige a edição do seu vídeo narrado.<br><b>Você decide, a IA executa.</b></p>
 
-| | Etapa | O que você recebe |
-|:-:|---|---|
-| **1** | Ideia e referência de estilo | Briefing e ficha do estilo que o vídeo vai seguir |
-| **2** | Roteiro | Texto feito para ser falado, com as fontes anotadas |
-| **3** | Narração | Voz limpa, do começo ao fim |
-| **4** | Preparar o material | Cada frase com o segundo em que é dita |
-| **5** | Cortes | Voz com ritmo, sem erros nem pausas mortas |
-| **6** | Plano visual | O que aparece em cada segundo |
-| **7** | Buscar imagens e vídeos | Material separado, com licença e crédito |
-| **8** | Animações | Cenas animadas, presas à palavra certa |
-| **9** | Câmera e movimento | Fotos, vídeos e documentos com movimento |
-| **10** | Som | Música e efeitos equilibrados com a voz |
-| **11** | Montagem e conferência | O vídeo final, revisado |
+<br>
 
-O vídeo fica no seu computador. O fluxo não publica nada.
+<a name="como-funciona"></a>
+<p><img src="imagens/t-etapas.png" alt="Como funciona" width="100%"></p>
 
-## Instalar
+<p><img src="imagens/etapas.png" alt="11 etapas. Preparar: ideia e referência, roteiro, narração, preparo. Montar o visual: cortes, plano visual, imagens e vídeos, animações. Finalizar: câmera, som, montagem." width="100%"></p>
+
+<p align="center"><img src="imagens/conversa.png" alt="Exemplo: a IA pergunta o tema e o vídeo de referência, depois mede os cortes e mostra o resumo do estilo." width="85%"></p>
+
+<br>
+
+<a name="instalar"></a>
+<p><img src="imagens/t-instalar.png" alt="Instalar" width="100%"></p>
 
 ### Deixe a IA instalar
 
 Copie o texto abaixo e mande para a sua IA (Claude Code, Codex, Gemini, OpenCode...):
 
 ```text
-Instale a skill "iniciarfluxo" deste repositório: https://github.com/innerstrengthhhhh-star/iniciarfluxo
-Copie a pasta iniciarfluxo para a sua pasta de skills. Se já existir uma com esse nome, me avise antes de substituir.
+Instale a skill "iniciarfluxo" deste repositório:
+https://github.com/innerstrengthhhhh-star/iniciarfluxo
+Copie a pasta iniciarfluxo para a sua pasta de skills.
+Se já existir uma com esse nome, me avise antes de substituir.
 ```
 
 Ela baixa e coloca na pasta certa. Se pedir autorização, é só aprovar. Depois, abra uma conversa nova e chame a skill.
@@ -76,7 +79,10 @@ FFmpeg e Python, para corte, som e montagem, e uma ferramenta de transcrição, 
 
 </details>
 
-## Prefere editar sem IA?
+<br>
+
+<a name="guia"></a>
+<p><img src="imagens/t-guia.png" alt="Prefere editar sem IA?" width="100%"></p>
 
 O guia em PDF ensina as mesmas 11 etapas para qualquer programa de edição. As [fichas em branco](modelos) acompanham cada fase do trabalho.
 
@@ -86,6 +92,13 @@ O guia em PDF ensina as mesmas 11 etapas para qualquer programa de edição. As 
 
 <p align="center"><a href="Guia-de-Edicao.pdf"><b>Abrir o guia em PDF</b></a></p>
 
-## Licença
+<br>
+
+<a name="licenca"></a>
+<p><img src="imagens/t-licenca.png" alt="Licença" width="100%"></p>
 
 Use, compartilhe e adapte, dando o crédito. **Não é permitido vender**, nem sozinho nem dentro de curso, pacote ou produto pago. Licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br), resumida no arquivo [LICENSE](LICENSE).
+
+<br>
+
+<p align="center">Feito por <b>shiinyy</b> · <a href="#top">Voltar ao topo ↑</a></p>
