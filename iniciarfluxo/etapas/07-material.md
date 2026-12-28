@@ -17,7 +17,7 @@ Reunir os arquivos reais que o plano pede, com licença clara e boa qualidade.
 4. Anote autor, link e licença na folha de créditos (modelo 5) na hora em que baixar.
 5. Dê nomes claros, com o número da cena: c07_foto_laboratorio.jpg.
 
-## Como o Claude conduz
+## Como conduzir
 - Mostre as opções juntas, numeradas, numa folha só, com fonte e licença embaixo. A pessoa escolhe por número.
 - Peça o "sim" antes de baixar. Leia a licença na página do próprio arquivo.
 - Foto de pessoa que não é pública: não busque, pergunte.

@@ -17,7 +17,7 @@ Organizar os arquivos e saber em que segundo cada frase é dita.
 4. Compare a transcrição com o áudio: nomes próprios, números e frases que faltaram.
 5. Escreva uma lista com uma frase por linha e o tempo em que começa.
 
-## Como o Claude conduz
+## Como conduzir
 - Para transcrever, use faster-whisper ou outra ferramenta local com tempo por palavra. Se precisar instalar algo, diga o que é e espere o "sim".
 - Procure trechos com som de voz e sem palavra na transcrição: são falas que ela engoliu.
 

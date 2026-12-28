@@ -17,7 +17,7 @@ Ter uma voz limpa, com volume e tom estáveis do começo ao fim. Ela é o relóg
 4. Salve em WAV e guarde o original sem mexer.
 5. Ouça do começo ao fim e anote frases com tom, volume ou pronúncia diferentes.
 
-## Como o Claude conduz
+## Como conduzir
 - Confira o arquivo com ffprobe e volumedetect: duração, erros de leitura e pico.
 - A pessoa precisa ouvir e aprovar a voz antes da próxima etapa.
 

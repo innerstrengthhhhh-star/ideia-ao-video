@@ -16,7 +16,7 @@ Dar vida às fotos, vídeos e documentos e conduzir o olhar para o que está sen
 3. Em documento, comece mostrando a página e leve a câmera até o trecho citado.
 4. Assista às passagens entre cenas e veja se as direções combinam.
 
-## Como o Claude conduz
+## Como conduzir
 - Use transformação com precisão menor que um pixel. O zoompan do FFmpeg treme em zoom lento.
 - Entregue um rascunho do vídeo com as cenas numeradas para a pessoa pedir ajustes.
 

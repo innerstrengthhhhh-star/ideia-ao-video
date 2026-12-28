@@ -24,7 +24,7 @@ Fazer a música sustentar o clima e os efeitos marcarem o que aparece, sem briga
 5. Alinhe o ponto mais alto do efeito com o quadro de maior movimento.
 6. Ouça no fone e depois no alto-falante do celular.
 
-## Como o Claude conduz
+## Como conduzir
 - Meça no vídeo o quadro de maior movimento de cada passagem e alinhe o pico do som nele.
 - Compare cada efeito com a música no mesmo instante: o que ficar muito abaixo dela não será ouvido.
 - Numere os sons para a pessoa pedir ajustes por número.

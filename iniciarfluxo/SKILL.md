@@ -1,6 +1,6 @@
 ---
 name: iniciarfluxo
-description: "Conduz a edição de um vídeo narrado do começo ao fim, uma etapa por vez: ideia e referência de estilo, roteiro, narração, preparo, cortes, plano visual, material, animações, câmera, som e montagem final. Use em /iniciarfluxo ou quando a pessoa pedir para editar, planejar ou continuar um vídeo."
+description: "Conduz a edição de um vídeo narrado do começo ao fim, uma etapa por vez: ideia e referência de estilo, roteiro, narração, preparo, cortes, plano visual, material, animações, câmera, som e montagem final. Use em /iniciarfluxo, $iniciarfluxo ou quando a pessoa pedir para editar, planejar ou continuar um vídeo."
 ---
 
 # Fluxo de edição de vídeo
@@ -21,6 +21,8 @@ Guia a pessoa por 11 etapas. Termina com o vídeo pronto no computador dela; nã
 | 10 | Som | `etapas/10-som.md` |
 | 11 | Montagem e conferência | `etapas/11-montagem.md` |
 
+Os caminhos `etapas/` e `modelos/` ficam dentro da pasta desta skill, não na pasta do vídeo.
+
 ## Ao começar
 1. Procure `Trabalho/estado.md` na pasta aberta. Se existir, diga em poucas linhas onde o vídeo parou e ofereça continuar.
 2. Se não existir, confirme com a pessoa a pasta do projeto e crie `Brutos`, `Assets`, `Docs`, `Trabalho` e `Renders`.
@@ -29,7 +31,7 @@ Guia a pessoa por 11 etapas. Termina com o vídeo pronto no computador dela; nã
 
 ## Em toda etapa
 - **Referência primeiro:** a etapa 1 define os vídeos de referência e grava `Docs/referencia-de-estilo.md`. Da etapa 5 em diante, leia esse arquivo antes de decidir ritmo, imagem, câmera ou som. Se ele não existir, volte à pergunta da referência.
-- **Pergunte com opções:** use as perguntas do arquivo da etapa, uma por vez, em caixa de opções quando houver. Coloque a recomendada em primeiro. A pessoa sempre pode responder outra coisa. Pule o que ela já respondeu.
+- **Pergunte com opções:** use as perguntas do arquivo da etapa, uma por vez, em caixa de opções. Se o programa não tiver essa caixa, escreva as opções numeradas na mensagem, pare e espere a resposta. Coloque a recomendada em primeiro. A pessoa sempre pode responder outra coisa. Pule o que ela já respondeu.
 - **Decida o resto:** escolha cena, corte e som como um diretor faria e explique em uma linha.
 - **Uma etapa por vez:** mostre o resultado, espere a aprovação, marque como concluída em `Trabalho/estado.md` e só então ofereça a próxima.
 - **Já existe?** Se a pessoa trouxer roteiro, voz ou corte pronto, confira e pule a etapa.
@@ -37,7 +39,7 @@ Guia a pessoa por 11 etapas. Termina com o vídeo pronto no computador dela; nã
 - **Nunca salve por cima** de um arquivo entregue: v01, v02, v03. Nunca mova nem apague os arquivos da pessoa.
 - **Peça o "sim"** antes de instalar programas, baixar arquivos ou gastar dinheiro.
 - **Aprovou e mudou depois?** Avise quais etapas seguintes precisam ser refeitas.
-- **Olhe antes de mostrar:** abra quadros do resultado e corrija defeitos visíveis.
+- **Olhe antes de mostrar:** abra quadros do resultado e corrija defeitos visíveis. Se você não consegue ver imagens, diga isso, meça o que der com o FFmpeg e peça para a pessoa conferir os quadros.
 - **Aprendizados:** anote em `Trabalho/aprendizados.md` toda correção que vale para outros vídeos e leia esse arquivo antes de cada etapa.
 
 ## Onde ficam os arquivos

@@ -31,7 +31,7 @@ Escolher um tema com sinais de que as pessoas querem ver e decidir com quais ví
 5. Assista a cada um duas vezes: a primeira normal, a segunda pausando e preenchendo a ficha de referência (modelo 2).
 6. Resuma o estilo em 5 a 8 frases práticas, como "troca de imagem a cada 3 segundos" ou "fundo escuro com uma cor de destaque".
 
-## Como o Claude conduz
+## Como conduzir
 - Faça as perguntas uma de cada vez, com as opções acima, antes de qualquer pesquisa. Na terceira, a pessoa pode marcar mais de uma.
 - "Tenho os vídeos": peça os links ou arquivos. Para medir cortes e tirar quadros você precisa do arquivo; só com o link, analise o que a página e a transcrição mostrarem e diga o que não deu para medir.
 - "Tenho um canal": liste os vídeos mais vistos dele, mostre 3 com o motivo de cada um e peça a escolha.

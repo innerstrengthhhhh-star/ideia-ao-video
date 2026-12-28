@@ -23,7 +23,7 @@ Escrever um texto feito para ser falado, com fatos conferidos e um motivo para a
 4. Escreva o texto corrido, sem marcações de cena no meio da fala.
 5. Leia em voz alta. Onde você tropeçar, reescreva.
 
-## Como o Claude conduz
+## Como conduzir
 - Mostre a estrutura e espere a aprovação antes de escrever o texto inteiro.
 - O que não puder ser confirmado sai do texto ou vira um aviso para a pessoa. Nunca invente fonte.
 

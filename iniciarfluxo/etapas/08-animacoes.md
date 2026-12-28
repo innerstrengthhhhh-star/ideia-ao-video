@@ -8,7 +8,7 @@ Construir as cenas animadas do plano no estilo da referência, presas às palavr
 **Onde as animações serão feitas?**
 - No próprio programa de edição.
 - No After Effects ou parecido.
-- Em código, com o Claude.
+- Em código, feito pela IA.
 
 ## O que fazer
 1. Faça uma imagem parada de cada cena e aprove o visual.
@@ -17,7 +17,7 @@ Construir as cenas animadas do plano no estilo da referência, presas às palavr
 4. Prenda cada entrada à palavra que ela mostra.
 5. Assista a cada cena pausando no começo, no meio e no fim.
 
-## Como o Claude conduz
+## Como conduzir
 - Siga referencia-de-estilo.md em cores, fontes, ritmo e tipo de movimento.
 - Aprovação em duas partes antes de produzir tudo: folha com uma imagem parada por cena; depois um trecho curto animado.
 - Abra e olhe quadros do início, do meio e do fim de cada cena antes de entregar.

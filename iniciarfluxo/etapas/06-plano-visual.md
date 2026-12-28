@@ -23,7 +23,7 @@ Decidir no papel o que aparece em cada segundo. É a etapa que mais pesa na qual
 5. Anote a passagem de uma cena para a outra e confira se elas variam.
 6. Liste os arquivos que faltam.
 
-## Como o Claude conduz
+## Como conduzir
 - Numere cada cena (c01, c02...). A pessoa aprova, troca ou risca por número.
 - Mostre primeiro o gancho, ajuste e só depois planeje o resto.
 - Não anime nem baixe nada nesta etapa.

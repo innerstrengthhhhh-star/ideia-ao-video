@@ -17,7 +17,7 @@ Deixar a narração limpa e com ritmo. Depois de aprovada, ela trava, porque tud
 4. Ouça só a voz, sem imagem, do começo ao fim.
 5. Aprove e trave. Não mexa mais nos tempos depois daqui.
 
-## Como o Claude conduz
+## Como conduzir
 - Decida lendo as frases e deixe as contas de tempo para um script.
 - Entregue um rascunho leve com a voz cortada e a frase atual escrita na tela, para a pessoa ouvir e pedir ajustes por tempo.
 - Se o corte mudar depois de aprovado, avise quais etapas precisam ser refeitas antes de continuar.

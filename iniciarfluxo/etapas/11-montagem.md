@@ -17,7 +17,7 @@ Juntar tudo, procurar defeitos com calma e entregar o vídeo final. Nada de idei
 5. Exporte o final e assista ao arquivo exportado, não à prévia do programa.
 6. Veja uma vez no celular, que é onde muita gente vai assistir.
 
-## Como o Claude conduz
+## Como conduzir
 - Monte com FFmpeg, convertendo as cores para BT.709 e normalizando o volume em duas passadas.
 - Meça no arquivo final: resolução, quadros, duração de imagem e som, volume, trechos pretos e congelados. Depois olhe uma folha com um quadro por segundo.
 - Antes de entregar, corrija os defeitos que encontrar e conte o que ajustou.
