@@ -71,13 +71,16 @@ No Muse ou em outro programa que leia `SKILL.md`, use a pasta de skills dele. Es
 > [!TIP]
 > Separe de 1 a 3 vídeos com o estilo de edição que você quer. É uma das primeiras perguntas.
 
-<details>
-<summary><b>O que precisa estar instalado</b></summary>
-<br>
+### O que precisa estar no computador
 
-FFmpeg e Python, para corte, som e montagem, e uma ferramenta de transcrição, como o faster-whisper. Na primeira vez, a IA confere o que já existe e pede autorização antes de instalar o resto.
+| Item | Para que serve |
+|---|---|
+| Um programa de IA | Conduz o fluxo |
+| FFmpeg | Corte, montagem e som |
+| Python 3.9 ou mais novo | Scripts |
+| faster-whisper | Transcrição da narração |
 
-</details>
+**[Ver o guia completo de instalação, comando por comando →](REQUISITOS.md)**
 
 <br>
 
