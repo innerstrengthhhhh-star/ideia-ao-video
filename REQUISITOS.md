@@ -10,7 +10,7 @@ Depois de instalar o programa de IA (passo 1), copie e mande:
 
 ```text
 Leia o arquivo REQUISITOS.md de
-https://github.com/innerstrengthhhhh-star/iniciarfluxo
+https://github.com/innerstrengthhhhh-star/ideia-ao-video
 Veja o que já está instalado no meu computador,
 me mostre o que falta, instale TUDO da lista
 depois que eu autorizar e confira cada item.

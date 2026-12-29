@@ -32,7 +32,7 @@ Decidir no papel o que aparece em cada segundo. É a etapa que mais pesa na qual
 - Se você aparece na tela, a sua imagem é a base: planeje quando ela fica inteira, aproximada, dividida com um gráfico ou coberta por outra cena.
 - Pergunte sempre: "esta imagem explica esta frase?" Se ela serviria para qualquer vídeo, troque.
 - Use imagem real quando a coisa existe e pode ser vista: pessoa, lugar, documento, objeto.
-- Use animação para processo, comparação, número e ideia abstrata.
+- Use animação para processo, comparação, número e ideia abstrata. Consulte `referencias/motion-graphics.md` desta skill para variar o tipo de motion entre as cenas e anotar o estilo escolhido (ex.: `#16 gráfico animado`, `#17 mapa com rota`, `#44 match cut`).
 - Uma coisa protagonista por vez.
 - Cada cena dura de 3 a 8 segundos. Acima de 12, divida em duas.
 - Texto em momentos fortes. Escrever na tela a mesma frase que está sendo falada cansa.

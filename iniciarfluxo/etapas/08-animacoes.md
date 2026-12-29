@@ -18,7 +18,7 @@ Construir as cenas animadas do plano no estilo da referência, presas às palavr
 5. Assista a cada cena pausando no começo, no meio e no fim.
 
 ## Como conduzir
-- Siga referencia-de-estilo.md em cores, fontes, ritmo e tipo de movimento.
+- Siga `Docs/referencia-de-estilo.md` (e os estilos selecionados em `referencias/motion-graphics.md` desta skill) em cores, fontes, ritmo e tipo de movimento.
 - Aprovação em duas partes antes de produzir tudo: folha com uma imagem parada por cena; depois um trecho curto animado.
 - Abra e olhe quadros do início, do meio e do fim de cada cena antes de entregar.
 - Se a pessoa disser que ficou básico ou sem vida, refaça com outra ideia. Retoque não resolve.

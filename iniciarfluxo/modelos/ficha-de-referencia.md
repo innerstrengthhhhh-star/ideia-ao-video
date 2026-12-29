@@ -5,6 +5,7 @@ Vídeo e canal:
 Link:
 Por que escolhi:
 O que quero pegar dele (ritmo, animações, cores, som ou tudo):
+Estilos escolhidos no catálogo de motion graphics (referencias/motion-graphics.md):
 
 ## Ritmo
 Segundos entre trocas de imagem nos primeiros 30 segundos:

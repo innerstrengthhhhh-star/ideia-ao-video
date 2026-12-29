@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/innerstrengthhhhh-star/iniciarfluxo/releases/latest/download/iniciarfluxo.zip"><img src="imagens/baixar.png" alt="Baixar o fluxo" width="260"></a>
+  <a href="https://github.com/innerstrengthhhhh-star/ideia-ao-video/releases/latest/download/iniciarfluxo.zip"><img src="imagens/baixar.png" alt="Baixar o fluxo" width="260"></a>
 </p>
 
 <p align="center">
@@ -57,17 +57,17 @@ Copie o texto abaixo e mande para a sua IA (Claude Code, Codex, Gemini, OpenCode
 
 ```text
 Instale a versão mais recente da skill "iniciarfluxo":
-https://github.com/innerstrengthhhhh-star/iniciarfluxo
+https://github.com/innerstrengthhhhh-star/ideia-ao-video
 Siga o arquivo INSTALAR.md desse repositório.
 ```
 
 Não precisa baixar o zip: a IA pega a versão mais nova direto do repositório. Depois, abra uma conversa nova e chame a skill.
 
-**Para atualizar**, mande o mesmo texto de novo. A skill também avisa quando existir uma versão nova.
+**Atualização automática:** sempre que você iniciar o fluxo, a skill consulta este repositório sozinha; se houver uma versão nova, ela atualiza automaticamente e avisa você o que mudou. Você também pode mandar o texto acima quando quiser atualizar manualmente.
 
 ### Ou instale você mesmo
 
-1. [Baixe o zip](https://github.com/innerstrengthhhhh-star/iniciarfluxo/releases/latest/download/iniciarfluxo.zip) e extraia.
+1. [Baixe o zip](https://github.com/innerstrengthhhhh-star/ideia-ao-video/releases/latest/download/iniciarfluxo.zip) e extraia.
 2. Copie a pasta `skill/iniciarfluxo` para a pasta de skills do seu programa. Se ela não existir, crie.
 3. Abra o programa na pasta do seu vídeo e chame a skill.
 
@@ -84,7 +84,7 @@ No Windows, `~` é a sua pasta de usuário: `C:\Users\SEU-USUARIO`.
 No Muse ou em outro programa que leia `SKILL.md`, use a pasta de skills dele. Escolha um modelo que enxergue imagens: é assim que a IA analisa a referência e confere as cenas.
 
 > [!TIP]
-> Separe de 1 a 3 vídeos com o estilo de edição que você quer. É uma das primeiras perguntas.
+> Separe de 1 a 3 vídeos com o estilo de edição que você quer. Não tem referência ainda? A skill traz um catálogo com **56 referências de motion graphics** (em `referencias/motion-graphics.md`) para você escolher e combinar logo no começo.
 
 ### O que a IA instala
 

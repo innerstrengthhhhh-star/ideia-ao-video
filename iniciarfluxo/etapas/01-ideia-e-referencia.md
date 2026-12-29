@@ -17,8 +17,9 @@ Escolher um tema com sinais de que as pessoas querem ver e decidir com quais ví
 
 **Qual vai ser a referência do estilo de edição?**
 - Tenho os vídeos: mando de 1 a 3 links ou arquivos.
+- Quero escolher no catálogo de 56 referências de motion graphics da skill.
 - Tenho um canal de que gosto, mas não sei qual vídeo escolher.
-- Não tenho referência: quero 3 sugestões de estilos diferentes.
+- Não tenho referência: quero sugestões prontas para o meu tema.
 - Quero seguir um vídeo meu que já deu certo.
 
 **O que você quer pegar de cada referência?**
@@ -39,11 +40,12 @@ Escolher um tema com sinais de que as pessoas querem ver e decidir com quais ví
 ## Como conduzir
 - Faça as perguntas uma de cada vez, com as opções acima, antes de qualquer pesquisa. Na terceira, a pessoa pode marcar mais de uma.
 - "Tenho os vídeos": peça os links ou arquivos. Para medir cortes e tirar quadros você precisa do arquivo; só com o link, analise o que a página e a transcrição mostrarem e diga o que não deu para medir.
+- "Quero escolher no catálogo de 56 referências": abra `referencias/motion-graphics.md` (dentro da pasta desta skill), mostre as 8 categorias e os combos prontos (ou os estilos que mais combinam com o tema) para a pessoa escolher de 1 a 3 números (ex.: `#01`, `#16`, `#44`), e também liste canais/estúdios reais de exemplo indicados no catálogo se ela quiser ver em vídeo.
 - "Tenho um canal": liste os vídeos mais vistos dele, mostre 3 com o motivo de cada um e peça a escolha.
-- "Não tenho referência": mostre 3 estilos bem diferentes, cada um com um vídeo real de exemplo e uma linha explicando. Serve de partida: documentário calmo com imagens reais; animação explicativa em tela cheia; edição rápida com muitos cortes e texto.
+- "Não tenho referência": consulte `referencias/motion-graphics.md` e mostre 3 combinações bem diferentes adequadas ao tema da pessoa, cada uma com os números do catálogo, o clima visual e exemplos reais para estudo.
 - "Um vídeo meu": analise o vídeo e pergunte o que manter e o que melhorar.
 - Com o arquivo em mãos, use o FFmpeg: detecte os cortes, calcule a média de segundos entre eles no começo e no meio, e monte uma folha de quadros (um por segundo no começo, um a cada 5 segundos no resto). Olhe a folha antes de escrever.
-- Copie modelos/ficha-de-referencia.md para Docs, preencha uma por vídeo, mostre o resumo do estilo e só grave Docs/referencia-de-estilo.md com o "sim". Todas as etapas seguintes leem esse arquivo.
+- Copie modelos/ficha-de-referencia.md para Docs, preencha uma por vídeo (ou registre os números escolhidos do catálogo `referencias/motion-graphics.md`), mostre o resumo do estilo e só grave Docs/referencia-de-estilo.md com o "sim". Todas as etapas seguintes leem esse arquivo.
 
 ## Regras de ofício
 - O que medir na referência: segundos entre trocas de imagem, tipo de transição, quanto texto aparece, movimento de câmera, quantidade de efeitos sonoros e volume da música.
