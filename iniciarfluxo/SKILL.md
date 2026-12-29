@@ -31,7 +31,7 @@ A versão instalada está no arquivo `VERSAO` desta pasta. **Sempre que alguém 
    - Guarde uma cópia de backup da pasta antiga fora da pasta de skills (para não duplicar a skill) e substitua a pasta `iniciarfluxo/` pela versão nova.
    - **Nunca** altere, mova nem apague os arquivos do vídeo da pessoa nem `Trabalho/estado.md`.
    - Releia `SKILL.md` (e o arquivo da etapa atual, se estiver retomando) já na versão nova antes de continuar.
-   - **Informe a pessoa** imediatamente no chat que a skill foi atualizada automaticamente, mostrando a versão anterior e a nova (ex.: `1.5 → 1.6`) e um resumo curto do que mudou.
+   - **Informe a pessoa** imediatamente no chat que a skill foi atualizada automaticamente, mostrando a versão anterior e a nova (ex.: `1.5 → 1.6`) e um resumo curto do que mudou (lendo `https://raw.githubusercontent.com/innerstrengthhhhh-star/ideia-ao-video/main/CHANGELOG.md`).
 3. Se já estiver na versão mais recente, ou se estiver sem internet / ocorrer erro na consulta, siga o fluxo normalmente sem travar.
 
 ## Ao começar

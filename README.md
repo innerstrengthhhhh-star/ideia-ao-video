@@ -9,6 +9,7 @@
 <p align="center">
   <a href="#como-funciona"><b>Como funciona</b></a> &nbsp;•&nbsp;
   <a href="#instalar"><b>Instalar</b></a> &nbsp;•&nbsp;
+  <a href="CHANGELOG.md"><b>Novidades</b></a> &nbsp;•&nbsp;
   <a href="#licenca"><b>Licença</b></a>
 </p>
 
@@ -63,7 +64,7 @@ Siga o arquivo INSTALAR.md desse repositório.
 
 Não precisa baixar o zip: a IA pega a versão mais nova direto do repositório. Depois, abra uma conversa nova e chame a skill.
 
-**Atualização automática:** sempre que você iniciar o fluxo, a skill consulta este repositório sozinha; se houver uma versão nova, ela atualiza automaticamente e avisa você o que mudou. Você também pode mandar o texto acima quando quiser atualizar manualmente.
+**Atualização automática:** sempre que você iniciar o fluxo, a skill consulta este repositório sozinha; se houver uma versão nova, ela atualiza automaticamente e avisa você o que mudou. Você também pode mandar o texto acima quando quiser atualizar manualmente ou acompanhar tudo no **[histórico de atualizações (CHANGELOG.md)](CHANGELOG.md)**.
 
 ### Ou instale você mesmo
 
